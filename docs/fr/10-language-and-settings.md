@@ -16,6 +16,8 @@ Choisissez la langue, saisissez une clé Gemini et choisissez un modèle.
 
 3. **Effacer la clé** supprime la clé et votre accord. **Aide et guide** ouvre ce guide dans le navigateur.
 
+4. La section **Photos** indique combien des 2 photos gratuites restent aujourd'hui, ou que les photos illimitées sont débloquées. **Restaurer l'achat** récupère un achat fait avant avec le même identifiant Apple.
+
 ## Résultat
 
 Sans clé, l'application ne fonctionne qu'avec les étiquettes hors ligne. La clé n'est conservée que sur le téléphone, dans le Trousseau iOS, et une sauvegarde ne la transfère pas vers un autre appareil.

@@ -18,6 +18,10 @@ Fotografiere die Mahlzeit und die App schlägt Suchbegriffe vor, ohne Internet u
 
 Die Labels sind allgemein, kein exaktes Gericht, und in diesem Schritt verlässt das Foto das Telefon nicht. Für Name, Gramm und Kalorien siehe das nächste Szenario.
 
+## Gratis-Fotos und Freischalten
+
+Jeden Tag kannst du **2 Gratis-Fotos** nutzen, aufgenommen oder aus der Mediathek gewählt, mit oder ohne Gemini-Schlüssel. Beim dritten Foto des Tages erscheint ein Fenster **Unbegrenzte Fotos**. Tippe auf **Freischalten für …** (den Preis zeigt der App Store) für einen Einmalkauf ohne Abo; **Jetzt nicht** schließt das Fenster. Suche, Barcodes, manuelle Einträge, Favoriten, Ziele, Diagramme und Apple Health sind nie begrenzt. Hast du das Telefon gewechselt oder die App neu installiert, tippe im Fenster oder unter **Einstellungen → Fotos** auf **Kauf wiederherstellen**. Wer KaloCalc schon vor der Einführung des Limits hatte, behält unbegrenzte Fotos kostenlos.
+
 ---
 
 [← Zurück](04-search-and-barcode.md) · [Zum Inhalt](../../README.de.md#inhalt) · [Weiter →](06-photo-gemini-estimate.md)

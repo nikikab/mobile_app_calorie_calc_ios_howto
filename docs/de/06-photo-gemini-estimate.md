@@ -16,7 +16,7 @@ Gemini schätzt die Mahlzeit anhand des Fotos: Name, Gramm, Kalorien und Makros.
 
 ## Ergebnis
 
-Schätzungen sind ungefähr. Stimmt etwas nicht, korrigiere es mit dem nächsten Szenario. Ohne Schlüssel bekommt das Foto nur die Labels vom Gerät.
+Schätzungen sind ungefähr. Stimmt etwas nicht, korrigiere es mit dem nächsten Szenario. Ohne Schlüssel bekommt das Foto nur die Labels vom Gerät. Ist das Modell überlastet oder bricht die Verbindung ab, erscheint unter der Meldung die Schaltfläche **Erneut versuchen**, die dasselbe Foto noch einmal sendet; eine fehlgeschlagene Schätzung verbraucht kein Gratis-Foto. Zu den 2 Gratis-Fotos pro Tag siehe Szenario 5.
 
 ---
 

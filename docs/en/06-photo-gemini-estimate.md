@@ -16,7 +16,7 @@ Gemini estimates the meal from the photo: name, grams, calories and macros.
 
 ## Result
 
-Estimates are approximate. If something is off, fix it with the next scenario. Without a key the photo only gets the on-device labels.
+Estimates are approximate. If something is off, fix it with the next scenario. Without a key the photo only gets the on-device labels. If the model is overloaded or the connection drops, a **Try again** button appears under the message and sends the same photo again; a failed estimate does not use up a free photo. For the 2 free photos a day see scenario 5.
 
 ---
 

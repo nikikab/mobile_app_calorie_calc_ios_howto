@@ -16,6 +16,8 @@ Wähle die Sprache, gib einen Gemini-Schlüssel ein und wähle ein Modell.
 
 3. **Schlüssel löschen** entfernt den Schlüssel und deine Zustimmung. **Hilfe und Anleitung** öffnet diese Anleitung im Browser.
 
+4. Der Bereich **Fotos** zeigt, wie viele der 2 Gratis-Fotos heute noch übrig sind, oder dass unbegrenzte Fotos freigeschaltet sind. **Kauf wiederherstellen** holt einen früheren Kauf mit derselben Apple-ID zurück.
+
 ## Ergebnis
 
 Ohne Schlüssel arbeitet die App nur mit den Offline-Labels. Der Schlüssel wird nur auf dem Telefon im iOS-Schlüsselbund gespeichert, und eine Sicherung überträgt ihn nicht auf ein anderes Gerät.

@@ -16,6 +16,8 @@ Pick the language, enter a Gemini key and choose a model.
 
 3. **Clear key** removes the key and your agreement. **Help and guide** opens this guide in the browser.
 
+4. The **Photos** section shows how many of the 2 free photos are left today, or that unlimited photos are unlocked. **Restore purchase** brings back a purchase made earlier with the same Apple ID.
+
 ## Result
 
 Without a key the app works with the offline labels only. The key is stored only on the phone, in the iOS Keychain, and a backup does not move it to another device.

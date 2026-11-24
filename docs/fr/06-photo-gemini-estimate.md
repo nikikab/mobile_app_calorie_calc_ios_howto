@@ -16,7 +16,7 @@ Gemini estime le repas à partir de la photo : nom, grammes, calories et macros.
 
 ## Résultat
 
-Les estimations sont approximatives. Si quelque chose ne va pas, corrigez-le avec le scénario suivant. Sans clé, la photo n'obtient que les étiquettes de l'appareil.
+Les estimations sont approximatives. Si quelque chose ne va pas, corrigez-le avec le scénario suivant. Sans clé, la photo n'obtient que les étiquettes de l'appareil. Si le modèle est surchargé ou si la connexion coupe, un bouton **Réessayer** apparaît sous le message et renvoie la même photo ; une estimation échouée ne consomme pas de photo gratuite. Pour les 2 photos gratuites par jour, voir le scénario 5.
 
 ---
 

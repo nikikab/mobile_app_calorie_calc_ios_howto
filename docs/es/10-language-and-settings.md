@@ -16,6 +16,8 @@ Elige el idioma, introduce una clave de Gemini y elige un modelo.
 
 3. **Borrar clave** elimina la clave y tu acuerdo. **Ayuda y guía** abre esta guía en el navegador.
 
+4. La sección **Fotos** muestra cuántas de las 2 fotos gratis quedan hoy, o que las fotos ilimitadas están desbloqueadas. **Restaurar compra** recupera una compra hecha antes con el mismo ID de Apple.
+
 ## Resultado
 
 Sin clave, la aplicación solo funciona con las etiquetas sin conexión. La clave se guarda solo en el teléfono, en el llavero de iOS, y una copia de seguridad no la traslada a otro dispositivo.

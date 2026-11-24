@@ -2,7 +2,7 @@
 
 Qué ves al abrir KaloCalc por primera vez y cómo cambiar el idioma.
 
-**Requisitos:** Ninguno. La aplicación no necesita cuenta. Funciona en un iPhone con iOS 17 o posterior.
+**Requisitos:** Ninguno. La aplicación es gratuita y no necesita cuenta. Fotos de comida: 2 al día son gratis y una compra única desbloquea fotos ilimitadas (ver el escenario 5). Funciona en un iPhone con iOS 17 o posterior.
 
 ## Pasos
 

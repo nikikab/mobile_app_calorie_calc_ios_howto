@@ -18,6 +18,10 @@ Fotografía la comida y la aplicación sugiere términos de búsqueda, sin inter
 
 Las etiquetas son generales, no un plato exacto, y en esta fase la foto no sale del teléfono. Para nombre, gramos y calorías mira el siguiente escenario.
 
+## Fotos gratis y desbloqueo
+
+Cada día puedes usar **2 fotos gratis**, hechas o elegidas de la fototeca, con o sin clave de Gemini. Con la tercera foto del día aparece la hoja **Fotos ilimitadas**. Toca **Desbloquear por …** (el precio lo muestra la App Store) para una compra única, sin suscripción; **Ahora no** cierra la hoja. La búsqueda, los códigos de barras, la entrada manual, los favoritos, los objetivos, los gráficos y Apple Salud nunca tienen límite. Si cambiaste de teléfono o reinstalaste la aplicación, toca **Restaurar compra** en la hoja o en **Ajustes → Fotos**. Quien ya tenía KaloCalc antes de introducir el límite conserva las fotos ilimitadas gratis.
+
 ---
 
 [← Anterior](04-search-and-barcode.md) · [Volver al contenido](../../README.es.md#contenido) · [Siguiente →](06-photo-gemini-estimate.md)
