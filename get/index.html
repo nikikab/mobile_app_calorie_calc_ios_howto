@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>KaloCalc – Снимай храната, брой калориите</title>
+<meta name="description" content="Безплатно приложение за iPhone: снимаш храната и получаваш калории и макроси. Коледна промоция за неограничени снимки до 31.12.">
+<meta property="og:title" content="KaloCalc – Снимай храната, брой калориите">
+<meta property="og:description" content="Безплатно приложение за iPhone. Снимаш храната и получаваш калории и макроси.">
+<meta property="og:image" content="icon.png">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg1:#062f2c; --bg2:#0a6a5f; --lime:#c8f532; --ink:#08201e; --mute:#aacdc8; }
+  * { box-sizing: border-box; }
+  body { margin:0; min-height:100vh; font:17px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         color:#fff; background: radial-gradient(1000px 600px at 20% -10%, var(--bg2), var(--bg1) 70%) fixed; background-color:var(--bg1); }
+  main { max-width:520px; margin:0 auto; padding:40px 20px 28px; text-align:center; }
+  .icon { width:120px; height:120px; border-radius:27px; box-shadow:0 10px 30px rgba(0,0,0,.4); }
+  h1 { font-size:42px; margin:18px 0 4px; letter-spacing:-.5px; }
+  .tag { color:var(--lime); font-size:21px; font-weight:600; margin:0 0 22px; }
+  .free { display:inline-block; background:var(--lime); color:var(--ink); font-weight:800; letter-spacing:1px; font-size:14px; padding:9px 18px; border-radius:99px; }
+  .store { display:block; margin:22px auto 0; width:200px; }
+  .store img { width:100%; height:auto; display:block; }
+  .promo { margin-top:34px; padding:22px 20px; border-radius:22px; background:var(--lime); color:var(--ink); text-align:left; box-shadow:0 10px 36px rgba(200,245,50,.25); }
+  .promo h2 { margin:0 0 4px; font-size:13px; letter-spacing:2px; text-transform:uppercase; }
+  .price { font-size:34px; font-weight:800; margin:0; }
+  .price s { font-size:20px; font-weight:600; opacity:.55; margin-right:8px; }
+  .promo p { margin:6px 0 0; }
+  .code { display:inline-block; font:800 22px ui-monospace, SFMono-Regular, Menlo, monospace; background:var(--ink); color:var(--lime); padding:4px 12px; border-radius:10px; letter-spacing:2px; }
+  ol { margin:14px 0 0; padding-left:22px; }
+  ol li { margin:6px 0; }
+  .btn { display:block; margin-top:16px; background:var(--ink); color:#fff; text-decoration:none; text-align:center; font-weight:700; padding:14px 16px; border-radius:14px; }
+  .small { color:var(--mute); font-size:13px; margin-top:28px; }
+  .small a { color:var(--mute); }
+  ul { list-style:none; padding:0; margin:30px 0 0; color:var(--mute); }
+  ul li { margin:4px 0; }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" alt="KaloCalc" width="120" height="120">
+  <h1>KaloCalc</h1>
+  <p class="tag">Снимай храната.<br>Калкулирай калориите.</p>
+  <span class="free">БЕЗПЛАТНО ЗА СВАЛЯНЕ</span>
+
+  <a class="store" href="https://apps.apple.com/app/id6825008663" aria-label="Свали от App Store"><img src="appstore-badge.svg" alt="Свали от App Store"></a>
+
+  <ul>
+    <li>Снимаш храната и получаваш калории и макроси</li>
+    <li>Търсене на храни и баркод скенер</li>
+    <li>Цели, калкулатор и графики</li>
+  </ul>
+
+  <section class="promo" id="promo">
+    <h2>Коледна промоция до 31.12</h2>
+    <p class="price"><s>9,99 €</s>3,99 €</p>
+    <p>Неограничени снимки, еднократно плащане. Код: <span class="code">XMAS26</span></p>
+    <ol>
+      <li>Свали KaloCalc от App Store (бутонът по-горе).</li>
+      <li>Натисни „Въведи промо кода" и потвърди в прозореца на Apple.</li>
+    </ol>
+    <a class="btn" href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6825008663&amp;code=XMAS26">Въведи промо кода XMAS26</a>
+    <p style="font-size:13px;margin-top:12px">Можеш да го въведеш и ръчно: App Store → профилът ти → „Използване на подаръчна карта или код".</p>
+  </section>
+
+  <p class="small">Приложението е безплатно, а неограничените снимки са еднократна покупка (без абонамент). Търсенето, баркодовете и ръчното въвеждане са безплатни винаги.<br>
+  <a href="https://nikikab.github.io/kalocalc-privacy/">Поверителност</a></p>
+</main>
+<script>
+  // The promotion ends on 31 December 2026 (code valid until then); hide it afterwards.
+  if (new Date() > new Date("2027-01-01T00:00:00+02:00")) document.getElementById("promo").style.display = "none";
+</script>
+</body>
+</html>
