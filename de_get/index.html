@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>KaloCalc – Essen fotografieren, Kalorien zählen</title>
+<meta name="description" content="Kostenlose iPhone-App: Essen fotografieren und Kalorien und Makros erhalten. Weihnachtsaktion für unbegrenzte Fotos bis 31.12.">
+<meta property="og:title" content="KaloCalc – Essen fotografieren, Kalorien zählen">
+<meta property="og:description" content="Kostenlose iPhone-App. Essen fotografieren und Kalorien und Makros erhalten.">
+<meta property="og:image" content="icon.png">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg1:#062f2c; --bg2:#0a6a5f; --lime:#c8f532; --ink:#08201e; --mute:#aacdc8; }
+  * { box-sizing: border-box; }
+  body { margin:0; min-height:100vh; font:17px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         color:#fff; background: radial-gradient(1000px 600px at 20% -10%, var(--bg2), var(--bg1) 70%) fixed; background-color:var(--bg1); }
+  main { max-width:520px; margin:0 auto; padding:40px 20px 28px; text-align:center; }
+  .icon { width:120px; height:120px; border-radius:27px; box-shadow:0 10px 30px rgba(0,0,0,.4); }
+  h1 { font-size:42px; margin:18px 0 4px; letter-spacing:-.5px; }
+  .tag { color:var(--lime); font-size:21px; font-weight:600; margin:0 0 22px; }
+  .free { display:inline-block; background:var(--lime); color:var(--ink); font-weight:800; letter-spacing:1px; font-size:14px; padding:9px 18px; border-radius:99px; }
+  .store { display:block; margin:22px auto 0; width:200px; }
+  .store img { width:100%; height:auto; display:block; }
+  .promo { margin-top:34px; padding:22px 20px; border-radius:22px; background:var(--lime); color:var(--ink); text-align:left; box-shadow:0 10px 36px rgba(200,245,50,.25); }
+  .promo h2 { margin:0 0 4px; font-size:13px; letter-spacing:2px; text-transform:uppercase; }
+  .price { font-size:34px; font-weight:800; margin:0; }
+  .price s { font-size:20px; font-weight:600; opacity:.55; margin-right:8px; }
+  .promo p { margin:6px 0 0; }
+  .code { display:inline-block; font:800 22px ui-monospace, SFMono-Regular, Menlo, monospace; background:var(--ink); color:var(--lime); padding:4px 12px; border-radius:10px; letter-spacing:2px; }
+  ol { margin:14px 0 0; padding-left:22px; }
+  ol li { margin:6px 0; }
+  .btn { display:block; margin-top:16px; background:var(--ink); color:#fff; text-decoration:none; text-align:center; font-weight:700; padding:14px 16px; border-radius:14px; }
+  .small { color:var(--mute); font-size:13px; margin-top:28px; }
+  .small a { color:var(--mute); }
+  ul { list-style:none; padding:0; margin:30px 0 0; color:var(--mute); }
+  ul li { margin:4px 0; }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" alt="KaloCalc" width="120" height="120">
+  <h1>KaloCalc</h1>
+  <p class="tag">Essen fotografieren.<br>Kalorien berechnen.</p>
+  <span class="free">KOSTENLOS LADEN</span>
+
+  <a class="store" href="https://apps.apple.com/app/id6825008663" aria-label="Laden im App Store"><img src="appstore-badge.svg" alt="Laden im App Store"></a>
+
+  <ul>
+    <li>Essen fotografieren und Kalorien und Makros erhalten</li>
+    <li>Lebensmittelsuche und Barcode-Scanner</li>
+    <li>Ziele, Rechner und Diagramme</li>
+  </ul>
+
+  <section class="promo" id="promo">
+    <h2>Weihnachtsaktion bis 31.12.</h2>
+    <p class="price"><s>9,99 €</s>3,99 €</p>
+    <p>Unbegrenzte Fotos, einmalige Zahlung. Code: <span class="code">XMAS26</span></p>
+    <ol>
+      <li>Lade KaloCalc aus dem App Store (Button oben).</li>
+      <li>Tippe auf „Promo-Code einlösen“ und bestätige im Apple-Fenster.</li>
+    </ol>
+    <a class="btn" href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6825008663&amp;code=XMAS26">Promo-Code XMAS26 einlösen</a>
+    <p style="font-size:13px;margin-top:12px">Du kannst den Code auch manuell einlösen: App Store → dein Profil → „Geschenkkarte oder Code einlösen“.</p>
+  </section>
+
+  <p class="small">Die App ist kostenlos, unbegrenzte Fotos sind ein einmaliger Kauf (kein Abo). Suche, Barcodes und manuelle Eingabe bleiben immer kostenlos.<br>
+  <a href="https://nikikab.github.io/kalocalc-privacy/">Datenschutz</a></p>
+</main>
+<script>
+  // The promotion ends on 31 December 2026 (code valid until then); hide it afterwards.
+  if (new Date() > new Date("2027-01-01T00:00:00+02:00")) document.getElementById("promo").style.display = "none";
+</script>
+</body>
+</html>
